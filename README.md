@@ -14,9 +14,9 @@
 
 ### About · Sobre mí
 
-🇬🇧 I build fast websites for local businesses and my own products, mostly where the web meets financial markets. Enterprise background with **Adobe Experience Manager (AEM)**.
+🇬🇧 I build fast websites for local businesses and my own products, mostly where the web meets financial markets. Former **AEM Developer at VASS** (Sep 2024 – Jun 2025).
 
-🇪🇸 Hago webs rápidas para negocios locales y construyo mis propios productos, sobre todo donde se cruzan la web y los mercados financieros. Experiencia en entorno enterprise con **Adobe Experience Manager (AEM)**.
+🇪🇸 Hago webs rápidas para negocios locales y construyo mis propios productos, sobre todo donde se cruzan la web y los mercados financieros. Antes, **desarrollador AEM en VASS** (sep 2024 – jun 2025).
 
 ---
 
@@ -33,7 +33,7 @@
 
 More on my [portfolio](https://ruben3242.github.io) · 🇪🇸 Todos los proyectos, en español, en mi [portfolio](https://ruben3242.github.io).
 
-**Education:** Computer Engineering (in progress) · Higher Technician in Cross-Platform App Development (DAM) · Cisco CyberOps Associate
+**Education:** Computer Engineering (2025 – present) · Higher Technician in Cross-Platform App Development (DAM, dual program, 2023 – 2025) · Cisco CyberOps Associate
 
 ---
 
